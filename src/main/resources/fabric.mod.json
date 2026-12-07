@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "donutpay",
+  "version": "${version}",
+  "name": "Donut Pay Alerts",
+  "description": "Shows tiered visuals and sounds when someone pays you on DonutSMP.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.donutpay.DonutPayClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -90,7 +90,7 @@ public class PaymentSounds {
     /** Plays a sound now (delayTicks = 0) or after some ticks (20 ticks = 1 second). */
     private static void sound(SoundEvent event, float pitch, float volume, int delayTicks) {
         Runnable action = () -> MinecraftClient.getInstance().getSoundManager()
-                .play(PositionedSoundInstance.master(event, pitch, volume));
+.play(PositionedSoundInstance.master(event, pitch, volume));
         if (delayTicks <= 0) {
             action.run();
         } else {
